@@ -1,38 +1,47 @@
-# Hi, I'm Anas 👋
+## Profile snapshot
 
-### Computer Engineering Student | Aspiring Full-Stack Developer
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=anassk-cell"><img src="https://www.gitskins.com/api/section/hero?username=anassk-cell&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F273570857%3Fv%3D4" alt="anassk-cell hero visual" /></a>
+</p>
 
-I'm a Computer Engineering student at M.H. Saboo Siddik College of Engineering, Mumbai, interested in building practical web applications and solving real-world problems through software.
+**Muhammad Anas Shaikh** · Frontend or full-stack engineer
 
-I enjoy exploring full-stack development, AI-powered applications, and technologies that can make everyday experiences better.
+## About
 
-## 🚀 Featured Projects
+> Computer Engineering Student | Aspiring Full-Stack Developer | Building practical web applications | Exploring AI &amp; Software Engineering
 
-- **[Proofly](https://github.com/anassk-cell/proofly-warranty-manager)** — A Django-based warranty management application.
-- **[ParkEase](https://github.com/anassk-cell/ParkEase)** — A smart parking solution concept focused on the Mumbai Metropolitan Region.
-- **[NOVAPICK](https://github.com/anassk-cell/NOVAPICK-AI-SLAESMAN)** — An AI-powered shopping assistant project.
-- **[TrackAssign](https://github.com/anassk-cell/TrackAssig)** — A student assignment tracking application.
+- 📍 Based in **Bhiwandi, Maharashtra, India**
+- 🌐 [Website](https://anassk-cell.github.io/portfolio/)
+- 👥 **2** followers · **2** following
 
-## 💻 Technologies & Skills
+**Open to:** thoughtful collaboration and useful open source
 
-- **Languages:** C, Java, Python, JavaScript
-- **Frontend:** HTML, CSS, JavaScript, React
-- **Backend:** Node.js, Express.js, Django
-- **Database:** MongoDB, SQLite
-- **Tools:** Git, GitHub, VS Code
+## Proof at a glance
 
-## 🎯 Currently Working On
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=anassk-cell&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F273570857%3Fv%3D4" alt="anassk-cell stats visual" />
+</p>
 
-- Strengthening my full-stack development skills.
-- Building practical projects for my developer portfolio.
-- Exploring AI integration and modern web technologies.
-- Learning through hackathons and collaborative projects.
+<p><code>78 contributions</code> · <code>1 day streak</code></p>
 
-## 🤝 Connect With Me
+## Core toolkit
 
-- [LinkedIn](https://www.linkedin.com/in/muhammad-anas-5b1b4a1b9/)
-- [GitHub](https://github.com/anassk-cell)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=anassk-cell&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F273570857%3Fv%3D4" alt="anassk-cell stack visual" />
+</p>
 
----
+## Selected work
 
-*Learning, building, and improving — one project at a time.*
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=anassk-cell&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F273570857%3Fv%3D4" alt="anassk-cell projects visual" />
+</p>
+
+## Let’s connect
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=anassk-cell&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F273570857%3Fv%3D4" alt="anassk-cell social visual" />
+</p>
+
+<a href="https://github.com/anassk-cell">GitHub</a> · <a href="https://anassk-cell.github.io/portfolio/">Website</a>
+
+<p align="center"><sub>Muhammad Anas Shaikh · <a href="https://www.gitskins.com/readme-generator?template=community-student-hiring-k91x">student hiring</a> template by <a href="https://www.gitskins.com/creators/Mgeorgievska">@Mgeorgievska</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=anassk-cell">GitSkins</a></sub></p>
