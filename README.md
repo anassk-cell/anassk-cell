@@ -10,7 +10,7 @@
 
 > Computer Engineering Student | Aspiring Full-Stack Developer | Building practical web applications | Exploring AI &amp; Software Engineering
 
-- 📍 Based in **Bhiwandi, Maharashtra, India**
+- 📍 Based in **Vikhroli, Mumbai, Maharashtra, India**
 - 🌐 [Website](https://anassk-cell.github.io/portfolio/)
 - 👥 **2** followers · **2** following
 
